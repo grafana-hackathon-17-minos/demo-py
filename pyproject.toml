@@ -1,0 +1,8 @@
+[project]
+name = "demo-py"
+version = "0.1.0"
+description = "Minos demo: deliberately-stale Python deps for Renovate to bump."
+requires-python = ">=3.10"
+dependencies = [
+    "requests==2.31.0",
+]
